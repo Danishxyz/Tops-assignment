@@ -1,0 +1,53 @@
+.club-nav {
+    background-color: #14532d;
+}
+
+.club-nav .navbar-brand {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.club-nav .nav-link {
+    color: white;
+    margin-left: 10px;
+}
+
+.club-nav .nav-link:hover {
+    color: #ffc107;
+}
+
+.club-nav .nav-link.active {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.carousel-item {
+    height: 300px;
+}
+
+.slide-one {
+    height: 300px;
+    background-color: #198754;
+}
+
+.slide-two {
+    height: 300px;
+    background-color: #0d6efd;
+}
+
+.slide-three {
+    height: 300px;
+    background-color: #dc3545;
+}
+
+.carousel-caption {
+    bottom: 70px;
+}
+
+.carousel-caption h2 {
+    font-weight: bold;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
