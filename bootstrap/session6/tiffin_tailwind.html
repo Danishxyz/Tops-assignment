@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="flex items-center justify-between px-6 py-4 bg-white shadow-md">
+        <div class="text-xl font-bold">
+            Fresh Tiffin
+        </div>
+        <div class="flex gap-6">
+            <a href="#plans">Menu</a>
+            <a href="#plans">Plans</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="bg-green-700 text-white py-20 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-5">
+            Homemade Meals, Delivered Fresh
+        </h1>
+        <p class="text-lg mb-8">
+            Healthy, tasty and affordable tiffin meals made with care every day.
+        </p>
+        <a href="#plans"
+           class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300">
+            Explore Meal Plans
+        </a>
+    </section>
+
+    <section id="plans" class="bg-gray-100 py-12 px-6">
+        <h2 class="text-3xl font-bold text-center mb-8">
+            Our Meal Plans
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg">
+                <h3 class="text-2xl font-semibold mb-3">
+                    Lunch Only
+                </h3>
+                <p class="text-3xl font-bold text-green-700 mb-3">
+                    ₹90
+                </p>
+                <p>
+                    A fresh, balanced homemade lunch delivered daily.
+                </p>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg">
+                <h3 class="text-2xl font-semibold mb-3">
+                    Lunch + Dinner
+                </h3>
+                <p class="text-3xl font-bold text-green-700 mb-3">
+                    ₹170
+                </p>
+                <p>
+                    Two wholesome meals to keep you fueled all day.
+                </p>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg">
+                <h3 class="text-2xl font-semibold mb-3">
+                    Monthly Pass
+                </h3>
+                <p class="text-3xl font-bold text-green-700 mb-3">
+                    ₹2,400
+                </p>
+                <p>
+                    Enjoy convenient daily meals at a great monthly value.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact"
+        class="bg-gray-900 text-gray-300 text-center py-6">
+        <p>Fresh Tiffin Service</p>
+        <p class="mt-2">
+            Fresh food. Homely taste. Delivered with care.
+        </p>
+    </footer>
+</body>
+</html>

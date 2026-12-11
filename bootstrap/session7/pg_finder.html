@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="pg_finder.css">
+</head>
+<body>
+    <header>
+        <div class="wrapper header-container">
+            <h2 class="logo">MyStay</h2>
+            <nav aria-label="Main navigation">
+                <a href="#listings">Find a PG</a>
+                <a href="#listings">Popular Cities</a>
+                <a href="">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrapper">
+        <section class="intro">
+            <p class="eyebrow">YOUR NEXT PLACE TO CALL HOME</p>
+            <h1>Find a PG that feels like home.</h1>
+            <p>
+                Explore comfortable, affordable paying guest stays
+                in popular Indian cities.
+            </p>
+            <div class="search-box">
+                <input
+                    type="search"
+                    placeholder="Search by city, e.g. Pune"
+                    aria-label="Search PGs by city"
+                >
+
+                <button type="button" aria-label="Open filters">
+                    &#9776;
+                </button>
+            </div>
+        </section>
+
+        <section id="listings">
+            <h2>Popular PG Listings</h2>
+            <div class="listing-grid">
+                <a href="#contact" class="pg-card"
+                   aria-labelledby="pg-pune">
+                    <span class="city">Pune</span>
+                    <h3 id="pg-pune">Greenwood Residency</h3>
+                    <p>Kothrud, Pune</p>
+                    <h2 class="rent">₹8,500
+                        <small>/ month</small>
+                    </h2>
+                    <p>2 Sharing · Furnished</p>
+                </a>
+                <a href="#contact" class="pg-card"
+                   aria-labelledby="pg-indore">
+                    <span class="city">Indore</span>
+                    <h3 id="pg-indore">UrbanNest Girls PG</h3>
+                    <p>Vijay Nagar, Indore</p>
+                    <h2 class="rent">₹6,000
+                        <small>/ month</small>
+                    </h2>
+                    <p>3 Sharing · Meals Included</p>
+                </a>
+                <a href="#contact" class="pg-card"
+                   aria-labelledby="pg-jaipur">
+                    <span class="city">Jaipur</span>
+                    <h3 id="pg-jaipur">Pink City Comfort Stay</h3>
+                    <p>Malviya Nagar, Jaipur</p>
+                    <h2 class="rent">₹7,500
+                        <small>/ month</small>
+                    </h2>
+                    <p>2 Sharing · Wi-Fi</p>
+                </a>
+                <a href="#contact" class="pg-card"
+                   aria-labelledby="pg-ahmedabad">
+                    <span class="city">Ahmedabad</span>
+                    <h3 id="pg-ahmedabad">Riverfront Living</h3>
+                    <p>Navrangpura, Ahmedabad</p>
+                    <h2 class="rent">₹9,000
+                        <small>/ month</small>
+                    </h2>
+                    <p>Single Sharing · Furnished</p>
+                </a>
+                <a href="#contact" class="pg-card"
+                   aria-labelledby="pg-surat">
+                    <span class="city">Surat</span>
+                    <h3 id="pg-surat">Textile Town PG</h3>
+                    <p>Adajan, Surat</p>
+                    <h2 class="rent">₹4,500
+                        <small>/ month</small>
+                    </h2>
+                    <p>4 Sharing · Wi-Fi</p>
+                </a>
+                <a href="#contact" class="pg-card"
+                   aria-labelledby="pg-bengaluru">
+                    <span class="city">Bengaluru</span>
+                    <h3 id="pg-bengaluru">Metro Park Co-Living</h3>
+                    <p>HSR Layout, Bengaluru</p>
+                    <h2 class="rent">₹12,000
+                        <small>/ month</small>
+                    </h2>
+                    <p>Single Sharing · AC Room</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h3>MyStay PG Finder</h3>
+        <p>Find your space. Feel at home.</p>
+        <p>© 2026 MyStay. All rights reserved.</p>
+    </footer>
+</body>
+</html>
