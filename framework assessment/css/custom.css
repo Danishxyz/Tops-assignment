@@ -1,0 +1,27 @@
+
+/* FORNELLO NAVBAR */
+
+.fornello-navbar {
+    background-color: #f9f3e8;
+}
+
+.fornello-navbar .navbar-brand {
+    color: #963c2b;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.fornello-navbar .navbar-brand small {
+    color: #78685a;
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    letter-spacing: 1px;
+}
+
+.fornello-navbar .nav-link {
+    color: #45372e;
+}
+
+.fornello-navbar .nav-link:hover {
+    color: #963c2b;
+}

@@ -1,0 +1,750 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fornello | Wood-Fired Pizza Café</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top fornello-navbar"
+         aria-label="Main navigation">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Fornello
+                <small class="d-block">WOOD-FIRED PIZZA CAFÉ</small>
+            </a>
+
+            <!-- MOBILE TOGGLER -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- NAVIGATION LINKS -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pizzas">Pizzas</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timings">Timings</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="book.html">Book a Table</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="offers.html">Offers</a>
+                    </li>
+
+                </ul>
+
+                <a href="book.html" class="btn btn-danger">
+                    Book a Table
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTAINER -->
+    <main class="container p-2 p-md-4 p-lg-5">
+
+
+        <!-- CAROUSEL SECTION -->
+        <section class="my-3 my-lg-5">
+
+            <div id="heroCarousel"
+                 class="carousel slide carousel-fade"
+                 data-bs-ride="carousel">
+
+                <!-- INDICATORS -->
+                <div class="carousel-indicators">
+
+                    <button type="button"
+                            data-bs-target="#heroCarousel"
+                            data-bs-slide-to="0"
+                            class="active"
+                            aria-current="true"
+                            aria-label="Slide 1">
+                    </button>
+
+                    <button type="button"
+                            data-bs-target="#heroCarousel"
+                            data-bs-slide-to="1"
+                            aria-label="Slide 2">
+                    </button>
+
+                    <button type="button"
+                            data-bs-target="#heroCarousel"
+                            data-bs-slide-to="2"
+                            aria-label="Slide 3">
+                    </button>
+
+                </div>
+
+
+                <!-- CAROUSEL SLIDES -->
+                <div class="carousel-inner rounded">
+
+
+                    <!-- SLIDE 1 -->
+                    <div class="carousel-item active"
+                         data-bs-interval="4000">
+
+                        <img src="../images/hero-pizza.jpg"
+                             class="d-block w-100"
+                             alt="Fresh wood-fired pizza">
+
+                        <div class="carousel-caption">
+
+                            <h1 class="display-5 fw-bold">
+                                Wood-fired in 90 seconds
+                            </h1>
+
+                            <p>
+                                Authentic Italian pizza, freshly baked
+                                in our traditional oven.
+                            </p>
+
+                            <a href="#pizzas" class="btn btn-danger">
+                                Explore Pizzas
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SLIDE 2 -->
+                    <div class="carousel-item"
+                         data-bs-interval="6000">
+
+                        <img src="../images/hero-pizza-2.jpg"
+                             class="d-block w-100"
+                             alt="Handcrafted sourdough pizza">
+
+                        <div class="carousel-caption">
+
+                            <h2 class="display-5 fw-bold">
+                                48-hour sourdough
+                            </h2>
+
+                            <p>
+                                Slowly prepared dough for a light,
+                                flavourful and crispy crust.
+                            </p>
+
+                            <a href="#pizzas" class="btn btn-danger">
+                                Explore Pizzas
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SLIDE 3 -->
+                    <div class="carousel-item"
+                         data-bs-interval="5000">
+
+                        <img src="../images/hero-pizza-3.jpg"
+                             class="d-block w-100"
+                             alt="Family enjoying freshly baked pizza">
+
+                        <div class="carousel-caption">
+
+                            <h2 class="display-5 fw-bold">
+                                Family nights on Tuesdays
+                            </h2>
+
+                            <p>
+                                Great pizza, good company and
+                                unforgettable family moments.
+                            </p>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PREVIOUS CONTROL -->
+                <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#heroCarousel"
+                        data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"
+                          aria-hidden="true">
+                    </span>
+
+                    <span class="visually-hidden">
+                        Previous
+                    </span>
+
+                </button>
+
+
+                <!-- NEXT CONTROL -->
+                <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#heroCarousel"
+                        data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"
+                          aria-hidden="true">
+                    </span>
+
+                    <span class="visually-hidden">
+                        Next
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIGNATURE PIZZAS -->
+        <section id="pizzas" class="my-3 my-lg-5">
+
+            <div class="text-center mb-4">
+
+                <p class="text-danger fw-bold">
+                    THE FORNELLO MENU
+                </p>
+
+                <h2 class="display-6">
+                    Our Signature Pizzas
+                </h2>
+
+                <p class="text-secondary">
+                    Fresh ingredients. Authentic flavours.
+                    Unforgettable taste.
+                </p>
+
+            </div>
+
+
+            <!-- PIZZA GRID -->
+            <div class="row g-4">
+
+
+                <!-- PIZZA 1 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/margherita.jpg"
+                             class="card-img-top"
+                             alt="Margherita pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Margherita
+                            </h3>
+
+                            <p class="card-text">
+                                San Marzano tomato, fresh mozzarella
+                                and basil.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹299
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PIZZA 2 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/farmhouse.jpg"
+                             class="card-img-top"
+                             alt="Farmhouse pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Farmhouse
+                            </h3>
+
+                            <p class="card-text">
+                                Bell peppers, mushrooms, onions
+                                and fresh vegetables.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹349
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PIZZA 3 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/peri-peri-paneer.jpg"
+                             class="card-img-top"
+                             alt="Paneer Tikka pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Paneer Tikka
+                            </h3>
+
+                            <p class="card-text">
+                                Spiced paneer tikka, onions,
+                                peppers and special sauce.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹379
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PIZZA 4 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/four-cheese.jpg"
+                             class="card-img-top"
+                             alt="Four Cheese pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Four Cheese
+                            </h3>
+
+                            <p class="card-text">
+                                Mozzarella, parmesan, cheddar
+                                and blue cheese.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹429
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PIZZA 5 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/Pesto_Veg.jpg"
+                             class="card-img-top"
+                             alt="Pesto Veg pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Pesto Veg
+                            </h3>
+
+                            <p class="card-text">
+                                Fresh pesto, seasonal vegetables
+                                and mozzarella.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹399
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PIZZA 6 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/Jain_Garden.jpg"
+                             class="card-img-top"
+                             alt="Jain Garden pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Jain Garden
+                            </h3>
+
+                            <p class="card-text">
+                                Fresh Jain-friendly vegetables,
+                                cheese and herbs.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹329
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PIZZA 7 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../images/Chilli_Corn.jpg"
+                             class="card-img-top"
+                             alt="Chilli Corn pizza">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title h5">
+                                Chilli Corn
+                            </h3>
+
+                            <p class="card-text">
+                                Sweet corn, chilli flakes,
+                                mozzarella and herbs.
+                            </p>
+
+                            <h4 class="text-danger h6">
+                                ₹349
+                            </h4>
+
+                            <a href="book.html" class="btn btn-danger">
+                                Book a Table
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- TIMINGS SECTION -->
+        <section id="timings" class="my-3 my-lg-5">
+
+            <div class="text-center mb-4">
+
+                <p class="text-danger fw-bold">
+                    A TABLE IN VESU
+                </p>
+
+                <h2 class="display-6">
+                    Visit Our Café
+                </h2>
+
+                <p class="text-secondary">
+                    Come for the pizza. Stay for the warmth.
+                </p>
+
+            </div>
+
+
+            <!-- DESKTOP AND TABLET TIMINGS TABLE -->
+            <div class="d-none d-md-block">
+
+                <div class="table-responsive">
+
+                    <table class="table table-striped table-hover">
+
+                        <thead class="table-dark">
+
+                            <tr>
+                                <th scope="col">Day</th>
+                                <th scope="col">Lunch</th>
+                                <th scope="col">Dinner</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Monday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Tuesday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Wednesday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Thursday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Friday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Saturday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Sunday</td>
+                                <td>12:00 PM – 3:00 PM</td>
+                                <td>7:00 PM – 11:00 PM</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOBILE TIMINGS SUMMARY -->
+            <div class="d-md-none text-center">
+
+                <div class="card shadow-sm">
+
+                    <div class="card-body">
+
+                        <h3 class="h5">
+                            Open daily
+                        </h3>
+
+                        <p class="mb-0">
+                            12–3 PM and 7–11 PM
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOCATION -->
+            <div class="text-center mt-4">
+
+                <p class="mb-1">
+                    <strong>Find Us</strong>
+                </p>
+
+                <p class="text-secondary">
+                    Vesu, Surat, Gujarat
+                </p>
+
+                <a href="book.html" class="btn btn-danger">
+                    Reserve Your Table
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light py-4">
+
+        <div class="container p-2 p-md-4 p-lg-5">
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+
+                    <h2 class="font-serif">
+                        Fornello
+                    </h2>
+
+                    <p class="small text-secondary">
+                        WOOD-FIRED PIZZA CAFÉ
+                    </p>
+
+                    <p class="small">
+                        An Italian wood-fired pizza café in the heart
+                        of Vesu, Surat.
+                    </p>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <h3 class="h6 text-warning">
+                        EXPLORE
+                    </h3>
+
+                    <a href="#pizzas" class="d-block text-light mb-2">
+                        Pizzas
+                    </a>
+
+                    <a href="#timings" class="d-block text-light mb-2">
+                        Timings
+                    </a>
+
+                    <a href="book.html" class="d-block text-light mb-2">
+                        Book a Table
+                    </a>
+
+                    <a href="offers.html" class="d-block text-light mb-2">
+                        Offers
+                    </a>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <h3 class="h6 text-warning">
+                        VISIT
+                    </h3>
+
+                    <p class="small">
+                        Vesu, Surat, Gujarat
+                    </p>
+
+                    <p class="small">
+                        Open daily
+                    </p>
+
+                    <p class="small">
+                        12–3 PM and 7–11 PM
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <hr>
+
+            <div class="d-flex justify-content-between flex-wrap gap-2">
+
+                <p class="small mb-0">
+                    © 2026 Fornello Wood-Fired Pizza Café
+                </p>
+
+                <p class="small text-warning mb-0">
+                    MADE WITH LOVE IN SURAT
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
