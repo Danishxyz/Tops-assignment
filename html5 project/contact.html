@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description"
+        content="Contact GharKaTiffin in Surat to enquire about monthly homemade meal plans and arrange your tiffin delivery." />
+    <title>Contact Us | GharKaTiffin</title>
+</head>
+<body>
+    <header>
+        <h1>GharKaTiffin</h1>
+        <p>Fresh Homemade Food Delivered to Your Doorstep</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Booking Enquiry Form</h2>
+            <p>
+                Fill out the form below to enquire about our monthly tiffin meal
+                plans.
+            </p>
+            <form method="get" action="contact.html">
+                <p>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+                </p>
+                <p>
+                    <label for="mobile">Mobile Number:</label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="Enter 10-digit mobile number"
+                        pattern="[0-9]{10}" maxlength="10" required />
+                </p>
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required />
+                </p>
+                <p>
+                    <label for="mealplan">Select Meal Plan:</label>
+                    <select id="mealplan" name="mealplan" required>
+                        <option value="" selected disabled>Select a meal plan</option>
+                        <option value="Basic">Basic Meal Plan - ₹1800</option>
+                        <option value="Standard">Standard Meal Plan - ₹2500</option>
+                        <option value="Premium">Premium Meal Plan - ₹3200</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Food Preference:</legend>
+                    <input type="radio" id="veg" name="food" value="Vegetarian" required />
+                    <label for="veg">Vegetarian</label>
+                    <input type="radio" id="nonveg" name="food" value="Non-Vegetarian" required />
+                    <label for="nonveg">Non-Vegetarian</label>
+                </fieldset>
+                <p>
+                    <label for="address">Delivery Address:</label>
+                    <textarea id="address" name="address" rows="5" cols="30"
+                        placeholder="Enter your complete delivery address" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">Submit Enquiry</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GharKaTiffin. All Rights Reserved.</p>
+        <p>Surat, Gujarat, India</p>
+    </footer>
+</body>
+</html>
