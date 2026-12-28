@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+
+        .plans {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            width: 230px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #1e40af;
+        }
+
+        .benefits {
+            display: none;
+            text-align: left;
+        }
+
+        #offer {
+            display: none;
+            background-color: #ffe5a0;
+            padding: 15px;
+            margin: 20px auto;
+            text-align: center;
+            border-radius: 5px;
+            max-width: 600px;
+        }
+
+        #trial-box {
+            display: none;
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            text-align: center;
+            border: 2px solid #2563eb;
+            border-radius: 10px;
+        }
+
+        #trial-box a {
+            color: red;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Fitness Zone Gym</h1>
+    <h2 style="text-align:center;">Our Membership Plans</h2>
+    <div class="plans">
+        <div class="card">
+            <h2>Monthly Plan</h2>
+            <h3>₹1,200</h3>
+
+            <button class="view-benefits">
+                View Benefits
+            </button>
+
+            <ul class="benefits">
+                <li>Access to gym equipment</li>
+                <li>Personal workout guidance</li>
+                <li>Locker facility</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Quarterly Plan</h2>
+            <h3>₹3,200</h3>
+
+            <button class="view-benefits">
+                View Benefits
+            </button>
+
+            <ul class="benefits">
+                <li>All monthly benefits</li>
+                <li>Diet consultation</li>
+                <li>Group fitness classes</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Yearly Plan</h2>
+            <h3>₹10,500</h3>
+
+            <button class="view-benefits">
+                View Benefits
+            </button>
+
+            <ul class="benefits">
+                <li>All quarterly benefits</li>
+                <li>Personal trainer sessions</li>
+                <li>Free gym merchandise</li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+        <button id="show-offer">
+            Show Offer
+        </button>
+    </div>
+
+    <div id="offer">
+        <h3>Festive offer: 20% off on the Yearly plan</h3>
+    </div>
+
+    <div style="text-align:center; margin-top:20px;">
+        <button id="book-trial">
+            Book Free Trial
+        </button>
+    </div>
+
+    <div id="trial-box">
+        <h2>Free Gym Trial</h2>
+        <p>Free 1-day pass, bring your own towel</p>
+        <a href="#" id="close-trial">Close</a>
+    </div>
+
+    <script src="gym_plans.js"></script>
+
+</body>
+
+</html>

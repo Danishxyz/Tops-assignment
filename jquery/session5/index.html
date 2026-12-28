@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 30px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #1e40af;
+        }
+
+        #search-box {
+            width: 100%;
+            padding: 12px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        #suggestions {
+            list-style: none;
+            padding: 0;
+            margin-top: 5px;
+        }
+
+        #suggestions li {
+            padding: 12px;
+            background-color: #f1f5f9;
+            margin-bottom: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        #suggestions li:hover {
+            background-color: #dbeafe;
+        }
+
+        #suggestions li.no-result {
+            color: red;
+            cursor: default;
+        }
+
+        #product-card {
+            display: none;
+            background-color: #eff6ff;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 5px solid #2563eb;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>BuildPro Hardware Store</h1>
+        <p>Search for your hardware products:</p>
+        
+        <input
+            type="text"
+            id="search-box"
+            placeholder="Search products...">
+
+        <ul id="suggestions"></ul>
+
+        <div id="product-card"></div>
+    </div>
+
+    <script type="application/json" id="product-data">
+
+    [
+        {
+            "id": 1,
+            "name": "Hammer",
+            "category": "Hand Tools",
+            "price": 250
+        },
+        {
+            "id": 2,
+            "name": "Screwdriver",
+            "category": "Hand Tools",
+            "price": 120
+        },
+        {
+            "id": 3,
+            "name": "Paint Brush",
+            "category": "Painting Tools",
+            "price": 90
+        },
+        {
+            "id": 4,
+            "name": "Wall Paint",
+            "category": "Paint",
+            "price": 850
+        },
+        {
+            "id": 5,
+            "name": "Drill Machine",
+            "category": "Power Tools",
+            "price": 2500
+        },
+        {
+            "id": 6,
+            "name": "Electric Drill",
+            "category": "Power Tools",
+            "price": 3200
+        },
+        {
+            "id": 7,
+            "name": "Measuring Tape",
+            "category": "Measuring Tools",
+            "price": 180
+        },
+        {
+            "id": 8,
+            "name": "Pliers",
+            "category": "Hand Tools",
+            "price": 200
+        },
+        {
+            "id": 9,
+            "name": "Wrench",
+            "category": "Hand Tools",
+            "price": 350
+        },
+        {
+            "id": 10,
+            "name": "Nails",
+            "category": "Fasteners",
+            "price": 50
+        },
+        {
+            "id": 11,
+            "name": "PVC Pipe",
+            "category": "Plumbing",
+            "price": 300
+        },
+        {
+            "id": 12,
+            "name": "Water Tap",
+            "category": "Plumbing",
+            "price": 450
+        },
+        {
+            "id": 13,
+            "name": "Paint Roller",
+            "category": "Painting Tools",
+            "price": 220
+        },
+        {
+            "id": 14,
+            "name": "Safety Helmet",
+            "category": "Safety Equipment",
+            "price": 500
+        },
+        {
+            "id": 15,
+            "name": "Hammer Drill",
+            "category": "Power Tools",
+            "price": 2800
+        }
+    ]
+
+    </script>
+
+    <script src="search.js"></script>
+
+</body>
+
+</html>

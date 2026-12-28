@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 30px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        select, button {
+            padding: 10px;
+            margin: 10px 5px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .notice {
+            background: #f1f5f9;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #2563eb;
+            border-radius: 5px;
+        }
+
+        .notice h3 {
+            color: #1e40af;
+            text-transform: capitalize;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>College Notice Board</h1>
+        <label for="block-filter">Select Block:</label>
+        <select id="block-filter">
+            <option value="all">All Blocks</option>
+            <option value="1">Block A</option>
+            <option value="2">Block B</option>
+            <option value="3">Block C</option>
+            <option value="4">Block D</option>
+            <option value="5">Block E</option>
+            <option value="6">Block F</option>
+            <option value="7">Block G</option>
+            <option value="8">Block H</option>
+            <option value="9">Block I</option>
+            <option value="10">Block J</option>
+            <option value="11">Block K</option>
+        </select>
+
+        <button id="load-notices">Load Notices</button>
+        <div id="notice-area"></div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="notice.js"></script>
+
+</body>
+
+</html>

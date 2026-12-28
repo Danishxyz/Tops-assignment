@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #1e40af;
+        }
+
+        li {
+            background-color: white;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        #no-batches {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Bright Future Tuition Classes</h1>
+    <h2>Available Batches</h2>
+    <div>
+        <button id="show-maths">Show Maths</button>
+        <button id="show-science">Show Science</button>
+        <button id="show-english">Show English</button>
+        <button id="show-all">Show All</button>
+        <button id="hide-evening">Hide Evening</button>
+        <button id="reset">Reset</button>
+        <button id="show-hindi">Show Hindi</button>
+    </div>
+
+    <ul id="batch-list">
+        <li class="batch maths" data-time="morning">
+            Class 9 Maths, 8 AM, ₹800 per month
+        </li>
+
+        <li class="batch science" data-time="evening">
+            Class 10 Science, 6 PM, ₹1000 per month
+        </li>
+
+        <li class="batch english" data-time="morning">
+            Class 8 English, 9 AM, ₹700 per month
+        </li>
+
+        <li class="batch maths" data-time="evening">
+            Class 10 Maths, 7 PM, ₹1000 per month
+        </li>
+
+        <li class="batch science" data-time="morning">
+            Class 9 Science, 10 AM, ₹800 per month
+        </li>
+
+        <li class="batch english" data-time="evening">
+            Class 9 English, 5 PM, ₹800 per month
+        </li>
+
+        <li class="batch maths" data-time="morning">
+            Class 8 Maths, 11 AM, ₹700 per month
+        </li>
+
+        <li class="batch science" data-time="evening">
+            Class 10 Science, 8 PM, ₹1000 per month
+        </li>
+    </ul>
+
+    <p id="no-batches" style="display: none;">
+        No batches available
+    </p>
+    
+    <script src="batches.js"></script>
+
+</body>
+</html>
