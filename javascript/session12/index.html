@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revision Checklist</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 30px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #287a3c;
+        }
+
+        form {
+            margin-bottom: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 65%;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            background-color: #287a3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        li {
+            padding: 10px;
+            margin: 8px 0;
+            background-color: #f1f1f1;
+            border-radius: 5px;
+        }
+
+        .done {
+            color: green;
+        }
+
+        .pending {
+            color: red;
+        }
+
+        #message {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Revision Checklist</h1>
+
+        <p id="message">Loading checklist...</p>
+
+        <form id="taskForm">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task"
+                required
+            >
+
+            <button type="submit">Add Task</button>
+
+        </form>
+
+        <h2>Filter Tasks</h2>
+
+        <button id="allBtn">All (<span id="allCount">0</span>)</button>
+
+        <button id="doneBtn">Done (<span id="doneCount">0</span>)</button>
+
+        <button id="pendingBtn">Pending (<span id="pendingCount">0</span>)</button>
+
+        <h2>Tasks</h2>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="checklist.js"></script>
+
+</body>
+
+</html>

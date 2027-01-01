@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Register</title>
+</head>
+<body>
+
+    <h1>Library Register</h1>
+
+    <h2>Issue a Book</h2>
+
+    <label for="bookSelect">Select Book:</label>
+    <select id="bookSelect">
+        <option value="">Select a book</option>
+    </select>
+
+    <br><br>
+
+    <label for="memberName">Member Name:</label>
+    <input type="text" id="memberName" placeholder="Enter member name">
+
+    <br><br>
+
+    <button id="issueBtn">Issue</button>
+
+    <p id="message"></p>
+
+    <h2>Available Books</h2>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>Book Title</th>
+                <th>Remaining Copies</th>
+            </tr>
+        </thead>
+        <tbody id="bookTable"></tbody>
+    </table>
+
+    <script src="library.js"></script>
+
+</body>
+</html>

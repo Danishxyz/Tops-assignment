@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Society Notice Board</title>
+</head>
+<body>
+
+    <h1 id="boardTitle">Green Valley Society</h1>
+
+    <p id="boardDate">Notice Board - 1 January 2027</p>
+
+    <h2>Add New Notice</h2>
+
+    <input type="text" id="newNotice" placeholder="Enter your notice">
+
+    <select id="category">
+        <option value="Maintenance">Maintenance</option>
+        <option value="Event">Event</option>
+        <option value="Security">Security</option>
+    </select>
+
+    <button id="addBtn">Add Notice</button>
+
+    <button id="clearBtn">Clear All</button>
+
+    <p>Characters typed: <span id="charCount">0</span></p>
+
+    <p>Total Notices: <span id="noticeCount">3</span></p>
+
+    <h2>All Notices</h2>
+
+    <ul id="noticeList">
+        <li>Water supply will be unavailable tomorrow.</li>
+        <li>Society meeting on Sunday at 5 PM.</li>
+        <li>Please keep the parking area clean.</li>
+    </ul>
+
+    <script src="board.js"></script>
+
+</body>
+</html>

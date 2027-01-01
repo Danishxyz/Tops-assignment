@@ -20,7 +20,6 @@ while (due > 0) {
     console.log("Remaining Due: ₹" + due);
 }
 
-// do...while loop - Payment Retry
 let attempt = 1;
 let successAttempt = 3;
 let paymentSuccess = false;

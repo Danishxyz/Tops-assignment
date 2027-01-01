@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canteen Token Board</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #ccc;
+        }
+
+        h1 {
+            color: #287a3c;
+        }
+
+        #status {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 30px 0;
+        }
+
+        button {
+            padding: 12px 25px;
+            background-color: #287a3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:disabled {
+            background-color: gray;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Canteen Token Board</h1>
+
+        <p id="status"></p>
+
+        <button id="orderBtn">Place Order</button>
+
+    </div>
+
+    <script src="token.js"></script>
+
+</body>
+</html>
