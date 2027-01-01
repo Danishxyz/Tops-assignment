@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Pass Calculator</title>
+</head>
+<body>
+
+    <h1>Bus Pass Calculator</h1>
+
+    <form id="passForm">
+
+        <label for="zone">Select Zone:</label>
+
+        <select id="zone">
+            <option value="1">Zone 1 - ₹400</option>
+            <option value="2">Zone 2 - ₹550</option>
+            <option value="3">Zone 3 - ₹700</option>
+        </select>
+
+        <br><br>
+
+        <label for="days">Travel Days:</label>
+        <input type="number" id="days" min="1" value="30">
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="student">
+            Student (25% Discount)
+        </label>
+
+        <br><br>
+
+        <button type="submit">Calculate</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <script src="pass.js"></script>
+    <script src="trace_demo.js"></script>
+
+</body>
+</html>

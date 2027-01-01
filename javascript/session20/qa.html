@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Shelf Validation QA</title>
+</head>
+<body>
+
+    <h1>Resource Shelf Validation Tests</h1>
+    <p>Open the browser console to view the test results.</p>
+
+    <script src="validate.js"></script>
+
+    <script>
+        const tests = [
+            {
+                input: { title: "", subject: "Maths" },
+                expected: "Title is required"
+            },
+            {
+                input: { title: "AB", subject: "Maths" },
+                expected: "Title must be at least 3 characters"
+            },
+            {
+                input: { title: "A".repeat(61), subject: "Maths" },
+                expected: "Title cannot exceed 60 characters"
+            },
+            {
+                input: { title: "Algebra Notes", subject: "" },
+                expected: "Please choose a subject"
+            },
+            {
+                input: { title: "   Algebra Notes   ", subject: "Maths" },
+                expected: ""
+            },
+            {
+                input: { title: "JavaScript Basics", subject: "Computer" },
+                expected: ""
+            }
+        ];
+
+        const results = tests.map(test => {
+            const actual = validateForm(test.input);
+
+            return {
+                input: JSON.stringify(test.input),
+                expected: test.expected || "Valid",
+                actual: actual || "Valid",
+                result: actual === test.expected ? "PASS" : "FAIL"
+            };
+        });
+
+        console.table(results);
+    </script>
+
+</body>
+</html>

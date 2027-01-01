@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Shelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Resource Shelf</h1>
+        <p>Save and manage your learning resources.</p>
+        <button type="button" id="themeToggle">Switch to Dark Mode</button>
+    </header>
+
+    <main>
+        <form id="resourceForm">
+            <div class="form-group">
+                <label for="title">Resource Title</label>
+                <input type="text" id="title" placeholder="Enter resource title">
+            </div>
+
+            <div class="form-group">
+                <label for="url">Resource URL</label>
+                <input type="text" id="url" placeholder="https://example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject">
+                    <option value="">Choose a subject</option>
+                    <option value="Maths">Maths</option>
+                    <option value="Science">Science</option>
+                    <option value="English">English</option>
+                    <option value="Computer">Computer</option>
+                </select>
+            </div>
+
+            <p id="formError"></p>
+
+            <button type="submit" id="submitButton">Add Resource</button>
+        </form>
+
+        <section>
+            <h2>Saved Resources</h2>
+            <div id="shelf" class="shelf"></div>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

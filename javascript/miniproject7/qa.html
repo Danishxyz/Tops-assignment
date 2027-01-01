@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Shelf QA</title>
+</head>
+<body>
+
+    <h1>Resource Shelf Validation Tests</h1>
+    <p>Open the browser console to see the results.</p>
+
+    <script type="module">
+        import { validateForm, validateURL } from "./validate.js";
+
+        const tests = [
+            {
+                input: { title: "", subject: "Maths" },
+                expected: "Title is required",
+                actual: () => validateForm({ title: "", subject: "Maths" })
+            },
+            {
+                input: { title: "AB", subject: "Maths" },
+                expected: "Title must be at least 3 characters",
+                actual: () => validateForm({ title: "AB", subject: "Maths" })
+            },
+            {
+                input: { title: "A".repeat(61), subject: "Maths" },
+                expected: "Title cannot exceed 60 characters",
+                actual: () => validateForm({ title: "A".repeat(61), subject: "Maths" })
+            },
+            {
+                input: { title: "Algebra Notes", subject: "" },
+                expected: "Please choose a subject",
+                actual: () => validateForm({ title: "Algebra Notes", subject: "" })
+            },
+            {
+                input: { title: "   Algebra Notes   ", subject: "Maths" },
+                expected: "Valid",
+                actual: () => validateForm({ title: "   Algebra Notes   ", subject: "Maths" })
+            },
+            {
+                input: { title: "JavaScript Basics", subject: "Computer" },
+                expected: "Valid",
+                actual: () => validateForm({ title: "JavaScript Basics", subject: "Computer" })
+            },
+            {
+                input: "https://example.com/maths",
+                expected: "Valid",
+                actual: () => validateURL("https://example.com/maths")
+            },
+            {
+                input: "example.com",
+                expected: "Enter a valid URL",
+                actual: () => validateURL("example.com")
+            }
+        ];
+
+        const results = tests.map(test => {
+            const actual = test.actual() || "Valid";
+
+            return {
+                input: JSON.stringify(test.input),
+                expected: test.expected,
+                actual: actual,
+                result: actual === test.expected ? "PASS" : "FAIL"
+            };
+        });
+
+        console.table(results);
+    </script>
+
+</body>
+</html>
